@@ -9,7 +9,6 @@ npm install
 npm run dev      # http://localhost:3000
 npm run build    # static site in ./out
 ```
-
 - `lib/content.json`, `lib/data.ts` – all copy and venture data
 - `app/` – routes: `/`, `/about`, `/ventures`, `/ventures/[slug]`, `/careers`, `/social-work`, `/blogs`, `/blogs/[slug]`, `/contact`
 - `components/` – header, footer, hero + hive, venture explorer, cards, counters, testimonials
