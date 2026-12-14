@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import { careers, contact } from "@/lib/data";
-
 export const metadata: Metadata = { title: "Careers" };
 
 export default function Careers() {
