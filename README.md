@@ -14,3 +14,6 @@ npm run build    # static site in ./out
 - `components/` – header, footer, hero + hive, venture explorer, cards, counters, testimonials
 - `public/images`, `public/logos` – photos and logos
 
+
+<img width="6292" height="3480" alt="hansikakvig-touchwood-world-website-diagram" src="https://github.com/user-attachments/assets/310bd422-4bb4-47ba-8c9b-bbf2ccf7574f" />
+
